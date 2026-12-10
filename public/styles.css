@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(180deg, #d8d8d8 0%, #f7f7f7 65%);
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.about-card {
+  width: min(100%, 460px);
+  padding: 36px 28px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+  text-align: center;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #d7c09a;
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 30px;
+}
+
+.intro {
+  margin: 0 0 24px;
+  line-height: 1.5;
+}
+
+input {
+  width: min(100%, 240px);
+  padding: 11px 12px;
+  border: 2px solid #777;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #315a83;
+  outline: 3px solid rgb(49 90 131 / 20%);
+}
+
+.greeting {
+  min-height: 24px;
+  margin: 14px 0 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

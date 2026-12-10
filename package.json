@@ -1,0 +1,28 @@
+{
+  "name": "myproject",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "description": "",
+  "homepage": "https://github.com/Tconnectt/intro_js#readme",
+  "bugs": {
+    "url": "https://github.com/Tconnectt/intro_js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tconnectt/intro_js.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mathjs": "^15.3.0"
+  }
+}
